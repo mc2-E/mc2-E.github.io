@@ -25,10 +25,10 @@ We connect multiscale physics, experimental evidence, and AI/ML to understand ho
     <div class="card-body">
       <p><strong>Conference news</strong> · <time datetime="2026-11-16">November 16, 2026</time></p>
       <h3 id="ans-winter-2026" style="margin-top: 0;">MC²=E at ANS Winter 2026</h3>
-      <p>Karim Ahmed is scheduled to present two talks at the 2026 ANS Winter Conference &amp; Expo in Phoenix on <strong>Wednesday, November 18</strong>. All times below are MST.</p>
+      <p>MC²=E presented two talks at the ANS Winter Conference &amp; Expo in Phoenix on <strong>November 18, 2026</strong>.</p>
       <ul>
-        <li><strong>10:20–10:40 a.m.</strong> — <a href="https://www.ans.org/meetings/wc2026/session/view-4069/">Phase-Field Modeling of Molten Salt Corrosion and Void Formation in 316 Stainless Steel</a>. <a href="{{ '/research/projects/molten-salt-corrosion/' | relative_url }}">Explore our molten-salt corrosion work →</a></li>
-        <li><strong>1:20–1:40 p.m.</strong> — <a href="https://www.ans.org/meetings/wc2026/session/view-4053/">Multiscale Modeling of High Burnup UO₂</a>. <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Explore our high burnup UO₂ fuel-performance work →</a></li>
+        <li><a href="https://www.ans.org/meetings/wc2026/session/view-4069/">Phase-Field Modeling of Molten Salt Corrosion and Void Formation in 316 Stainless Steel</a>. <a href="{{ '/research/projects/molten-salt-corrosion/' | relative_url }}">Explore our molten-salt corrosion work →</a></li>
+        <li><a href="https://www.ans.org/meetings/wc2026/session/view-4053/">Multiscale Modeling of High Burnup UO₂</a>. <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Explore our high burnup UO₂ fuel-performance work →</a></li>
       </ul>
     </div>
   </div>
