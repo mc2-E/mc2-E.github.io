@@ -1603,13 +1603,25 @@ html { zoom: 1.125; }
 }
 @media print { html { zoom: 1; } }
 
-/* Approved MC²=E BCC mark: keep the navigation compact at the existing page scale. */
+/* Approved A1 branding; preserve the existing page scale and theme palette. */
 .navbar.navbar-light .navbar-brand.lab-brand .lab-brand-mark {
   width: 139px;
   height: auto;
 }
 .post .post-title .lab-home-mark {
-  width: 540px;
+  width: 650px;
   max-width: 100%;
   height: auto;
+}
+.post .post-header .lab-home-expansion {
+  max-width: 650px;
+  margin: 0;
+  color: #2B181B;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+html[data-theme="dark"] .post .post-header .lab-home-expansion {
+  color: #FFF7F0;
 }

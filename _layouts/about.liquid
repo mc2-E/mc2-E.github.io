@@ -5,9 +5,9 @@ layout: default
   <header class="post-header">
     <h1 class="post-title">
       {% if page.permalink == '/' %}
-        <span class="sr-only">MC²=E — Materials under Challenging Conditions for Energy</span>
-        <img src="{{ '/assets/img/mc2e-bcc-primary-light.png' | relative_url }}" alt="" aria-hidden="true" width="1220" height="460" class="lab-home-mark only-light" fetchpriority="high">
-        <img src="{{ '/assets/img/mc2e-bcc-primary-dark.png' | relative_url }}" alt="" aria-hidden="true" width="1220" height="460" class="lab-home-mark only-dark">
+        <span class="sr-only">MC²=E</span>
+        <img src="{{ '/assets/img/mc2e-a1-hero-light.svg' | relative_url }}" alt="" aria-hidden="true" width="570" height="100" class="lab-home-mark only-light" fetchpriority="high">
+        <img src="{{ '/assets/img/mc2e-a1-hero-dark.svg' | relative_url }}" alt="" aria-hidden="true" width="570" height="100" class="lab-home-mark only-dark">
       {% elsif site.title == 'blank' %}
         <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
         {{ site.last_name }}
@@ -15,6 +15,9 @@ layout: default
         {{ site.title }}
       {% endif %}
     </h1>
+    {% if page.permalink == '/' %}
+      <p class="lab-home-expansion">Materials under Challenging Conditions for Energy</p>
+    {% endif %}
     <p class="desc">{{ page.subtitle }}</p>
   </header>
 
