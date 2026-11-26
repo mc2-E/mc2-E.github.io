@@ -1605,7 +1605,8 @@ html { zoom: 1.125; }
 
 /* Approved A1 branding; preserve the existing page scale and theme palette. */
 .navbar.navbar-light .navbar-brand.lab-brand .lab-brand-mark {
-  width: 139px;
+  width: 182px;
+  max-width: calc(100vw - 110px);
   height: auto;
 }
 .post .post-title .lab-home-mark {
