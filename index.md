@@ -43,6 +43,14 @@ We connect multiscale physics, experimental evidence, and AI/ML to understand ho
   <div class="card mb-3">
     <div class="card-body">
       <p><strong>Research highlight</strong></p>
+      <h3 id="316h-bending-corrosion" style="margin-top: 0;">How tensile stress affects corrosion in 316H stainless steel</h3>
+      <p>We collaborated on a four-point bending experiment that exposed 316H stainless steel to molten FLiNaK. Under the test conditions, regions in tension showed deeper grain-boundary attack than regions in compression.</p>
+      <p><a href="{{ '/publications/#stress-corrosion-316h' | relative_url }}">Read the 316H corrosion publication highlight →</a></p>
+    </div>
+  </div>
+  <div class="card mb-3">
+    <div class="card-body">
+      <p><strong>Research highlight</strong></p>
       <h3 id="uo2-diffusion-and-creep" style="margin-top: 0;">How radiation damage affects diffusion and creep in UO₂</h3>
       <p>Which defects remain mobile after irradiation? In uranium dioxide, their relative numbers depend on temperature. We traced how that balance affects uranium diffusion and the rate at which fuel deforms under stress.</p>
       <p><a href="{{ '/publications/#uo2-defect-survival' | relative_url }}">Read the UO₂ publication highlight →</a> · <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Fuel performance of high burnup UO₂ →</a></p>

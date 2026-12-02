@@ -23,6 +23,10 @@ How does damage at the scale of a uranium atom affect the behavior of a fuel pel
 
 [Read the diffusion and creep publication highlight →]({{ '/publications/#uo2-defect-survival' | relative_url }})
 
+**DOE NEUP Phase II continuation.** We are extending our models for undoped fuel to study how chromium-doped UO₂ behaves at high burnup under normal operation and accident-like transients. We will combine multiscale modeling with experimental data to test predictions of creep, fission gas release, heat conduction, and cracking.
+
+[See the DOE NEUP award listing →](https://neup.inl.gov/rd/continuation/projects/) · [Read the public Phase II project abstract (PDF) →](https://neup.inl.gov/content/uploads/14/2026/04/2025-Texas-AM-PhaseII-Technical-Abstract-PIIC-25-34130.pdf)
+
 <h2 id="uzr-processing">U–Zr metallic fuel</h2>
 
 We collaborated on a study of injection-cast and extruded U–10Zr using synchrotron X-ray diffraction and scanning electron microscopy. Together, we examined how fabrication and thermal treatment change phase morphology and microstrain.

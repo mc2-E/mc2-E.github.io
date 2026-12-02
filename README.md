@@ -1,4 +1,4 @@
-# MC²= E Lab – Materials under Challenging Conditions for Energy Applications
+# MC²= E Lab – Materials under Challenging Conditions for Energy
 
 This repository hosts the website for the **MC²= E Lab**, a research group in the Department of Nuclear Engineering at Texas A&M University.
 
