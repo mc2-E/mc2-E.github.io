@@ -27,6 +27,14 @@ How does damage at the scale of a uranium atom affect the behavior of a fuel pel
 
 [See the DOE NEUP award listing →](https://neup.inl.gov/rd/continuation/projects/) · [Read the public Phase II project abstract (PDF) →](https://neup.inl.gov/content/uploads/14/2026/04/2025-Texas-AM-PhaseII-Technical-Abstract-PIIC-25-34130.pdf)
 
+<h2 id="triso-fuel-performance">TRISO fuel performance modeling</h2>
+
+How does the porous carbon buffer affect the mechanical integrity of a TRISO fuel particle? In the published study, we used MOOSE to link particle-scale thermomechanics with mesoscale phase-field fracture. The simulations examined how buffer porosity and pore shape affect effective stiffness and fracture strength.
+
+**Related publication:** Merve Gencturk and Karim Ahmed, *Energies* 19(1), 56 (2026).
+
+[Read “Linking Buffer Microstructure to TRISO Nuclear Fuel Thermo-Mechanical Integrity” →](https://doi.org/10.3390/en19010056)
+
 <h2 id="uzr-processing">U–Zr metallic fuel</h2>
 
 We collaborated on a study of injection-cast and extruded U–10Zr using synchrotron X-ray diffraction and scanning electron microscopy. Together, we examined how fabrication and thermal treatment change phase morphology and microstrain.
