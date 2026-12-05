@@ -4,9 +4,34 @@ title: Home
 permalink: /
 ---
 
-We are a research group in the Department of Nuclear Engineering at Texas A&M University, led by **Karim Ahmed**.
+<style>
+.post .post-header { margin-bottom:1.15rem; }
+.post article .lab-home-intro { margin-bottom:.55rem; }
+.lab-home-links { display:flex; flex-wrap:wrap; gap:0 .85rem; margin:.15rem 0 .65rem; }
+.lab-home-links a { display:inline-flex; align-items:center; min-height:44px; font-weight:600; }
+.lab-home-links a, .lab-home-section a { text-decoration:underline; text-underline-offset:.16em; }
+.lab-home-links a:focus-visible, .lab-home-section a:focus-visible { outline:2px solid currentColor; outline-offset:.18rem; }
+.lab-home-section { --home-accent:#500000; --home-call:#faf6f5; }
+html[data-theme="dark"] .lab-home-section { --home-accent:#efb6c0; --home-call:#292123; }
+.lab-home-section a { color:var(--home-accent); }
+.lab-home-news-item { padding:.65rem 0; border-bottom:1px solid var(--global-divider-color); }
+.lab-home-news-item time, .lab-home-news-item .lab-home-kicker { font-size:.9rem; }
+.lab-home-section .lab-home-news-item h3 { margin:.14rem 0 .22rem; font-size:1.08rem; }
+.lab-home-section .lab-home-news-item p { margin:0 0 .3rem; }
+.lab-home-section .lab-home-news-item ul { margin:.2rem 0 .2rem; }
+.lab-home-call { border-left:3px solid var(--home-accent); padding:.65rem .8rem; margin:.45rem 0; background:var(--home-call); }
+.lab-home-section .lab-home-papers { margin:0; padding-left:1.25em; }
+.lab-home-papers li { margin:.36rem 0; }
+.lab-home-papers li[id], .lab-home-news-item [id] { scroll-margin-top:5rem; }
+</style>
 
-We connect multiscale physics, experimental evidence, and AI/ML to understand how energy materials evolve and perform. Our research supports the development, design, and qualification of materials for nuclear and broader energy applications.
+<p class="lab-home-intro">MC²=E is a computational materials research group led by <strong>Karim Ahmed</strong> in Texas A&amp;M’s Department of Nuclear Engineering. We connect microstructure to material performance with multiscale models, test predictions against experiments, and use machine learning and reduced-order models to make them faster.</p>
+
+<nav class="lab-home-links" aria-label="Lab quick links">
+  <a href="{{ '/about/' | relative_url }}">Research</a>
+  <a href="{{ '/publications/' | relative_url }}">Publications</a>
+  <a href="mailto:{{ site.data.socials.email | encode_email }}">Contact</a>
+</nav>
 
 <figure class="lab-figure" style="width: 75%; margin-left: auto; margin-right: auto;">
   <a href="{{ '/assets/img/research_workflow_2026.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the research workflow image at full size in a new tab">
@@ -15,88 +40,46 @@ We connect multiscale physics, experimental evidence, and AI/ML to understand ho
   <figcaption>Our research approach. <a href="{{ '/assets/img/research_workflow_2026.png' | relative_url }}" target="_blank" rel="noopener">View the full-size image (opens a new tab)</a>.</figcaption>
 </figure>
 
-**From physics to useful predictions:** we connect material structure to properties and performance through atomistic, phase-field and finite-element models. We use experimental comparisons to test and inform our models, and develop machine-learning and reduced-order approaches to accelerate predictions.
+<section class="lab-home-section" aria-labelledby="updates-heading">
+  <h2 id="updates-heading">Lab news</h2>
 
-[Explore our research →]({{ '/about/' | relative_url }})
+  <article class="lab-home-news-item">
+    <time datetime="2026-11-18">November 18, 2026</time>
+    <h3 id="ans-winter-2026">MC²=E at ANS Winter 2026</h3>
+    <p>We presented two talks at the ANS Winter Conference &amp; Expo in Phoenix:</p>
+    <ul>
+      <li><a href="https://www.ans.org/meetings/wc2026/session/view-4069/">Phase-Field Modeling of Molten Salt Corrosion and Void Formation in 316 Stainless Steel</a>. <a href="{{ '/research/projects/molten-salt-corrosion/' | relative_url }}">Related corrosion research</a></li>
+      <li><a href="https://www.ans.org/meetings/wc2026/session/view-4053/">Multiscale Modeling of High Burnup UO₂</a>. <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Related fuel-performance research</a></li>
+    </ul>
+  </article>
 
-<section aria-labelledby="updates-heading">
-  <h2 id="updates-heading">News and highlights</h2>
-  <div class="card mb-3">
-    <div class="card-body">
-      <p><strong>Conference news</strong> · <time datetime="2026-11-16">November 16, 2026</time></p>
-      <h3 id="ans-winter-2026" style="margin-top: 0;">MC²=E at ANS Winter 2026</h3>
-      <p>MC²=E presented two talks at the ANS Winter Conference &amp; Expo in Phoenix on <strong>November 18, 2026</strong>.</p>
-      <ul>
-        <li><a href="https://www.ans.org/meetings/wc2026/session/view-4069/">Phase-Field Modeling of Molten Salt Corrosion and Void Formation in 316 Stainless Steel</a>. <a href="{{ '/research/projects/molten-salt-corrosion/' | relative_url }}">Explore our molten-salt corrosion work →</a></li>
-        <li><a href="https://www.ans.org/meetings/wc2026/session/view-4053/">Multiscale Modeling of High Burnup UO₂</a>. <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Explore our high burnup UO₂ fuel-performance work →</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="card mb-3">
-    <div class="card-body">
-      <p><strong>Research news</strong> · <time datetime="2026-10-30">October 30, 2026</time></p>
-      <h3 id="hornig-tb2-msr" style="margin-top: 0;">Texas A&amp;M team to study recycled fuel for molten salt reactors</h3>
-      <p>Texas A&amp;M announced a $5.4 million award to the Texas A&amp;M Engineering Experiment Station (TEES) under ARPA-E’s HORNIG program. Lin Shao leads the TB²-MSR team, which brings together TEES, Savannah River National Laboratory and Natura Resources. The team aims to develop and test a thorium-based fuel salt containing transuranic elements from used nuclear fuel.</p>
-      <p><a href="https://stories.tamu.edu/news/2026/10/30/texas-am-awarded-5-4-million-to-explore-turning-nuclear-waste-into-fuel/">Read the Texas A&amp;M announcement →</a> · <a href="https://arpa-e.energy.gov/sites/default/files/2026-10/HORNIG_Project_Descriptions_FINAL.pdf">Read ARPA-E’s HORNIG project descriptions (PDF) →</a></p>
-    </div>
-  </div>
-  <div class="card mb-3">
-    <div class="card-body">
-      <p><strong>Research highlight</strong></p>
-      <h3 id="316h-bending-corrosion" style="margin-top: 0;">How tensile stress affects corrosion in 316H stainless steel</h3>
-      <p>We collaborated on a four-point bending experiment that exposed 316H stainless steel to molten FLiNaK. Under the test conditions, regions in tension showed deeper grain-boundary attack than regions in compression.</p>
-      <p><a href="{{ '/publications/#stress-corrosion-316h' | relative_url }}">Read the 316H corrosion publication highlight →</a></p>
-    </div>
-  </div>
-  <div class="card mb-3">
-    <div class="card-body">
-      <p><strong>Research highlight</strong></p>
-      <h3 id="uo2-diffusion-and-creep" style="margin-top: 0;">How radiation damage affects diffusion and creep in UO₂</h3>
-      <p>Which defects remain mobile after irradiation? In uranium dioxide, their relative numbers depend on temperature. We traced how that balance affects uranium diffusion and the rate at which fuel deforms under stress.</p>
-      <p><a href="{{ '/publications/#uo2-defect-survival' | relative_url }}">Read the UO₂ publication highlight →</a> · <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Fuel performance of high burnup UO₂ →</a></p>
-    </div>
-  </div>
-  <div class="card mb-3">
-    <div class="card-body">
-      <p><strong>Research highlight</strong></p>
-      <h3 id="fe-cr-segregation" style="margin-top: 0;">Why chromium enriches or depletes at grain boundaries</h3>
-      <p>Working with collaborators at Idaho National Laboratory, we investigated how defect production and absorption affect chromium segregation in dilute Fe–Cr. Our rate-theory study shows how these mechanisms can shift the transition from grain-boundary enrichment to depletion toward lower temperatures.</p>
-      <p><a href="{{ '/publications/#fe-cr-segregation' | relative_url }}">Read the Fe–Cr publication highlight →</a> · <a href="{{ '/research/projects/irradiation-induced-segregation/' | relative_url }}">Irradiation induced segregation in alloys →</a></p>
-    </div>
-  </div>
-  <div class="card mb-3">
-    <div class="card-body">
-      <p><strong>Research highlight</strong></p>
-      <h3 style="margin-top: 0;">How processing shapes U–Zr fuel microstructure</h3>
-      <p>We collaborated on a study comparing cast and extruded U–10Zr with synchrotron X-ray diffraction and electron microscopy, revealing distinct responses to annealing and quenching.</p>
-      <a href="{{ '/publications/#uzr-processing' | relative_url }}">Read the U–Zr publication highlight →</a>
-    </div>
-  </div>
-  <div class="card mb-3">
-    <div class="card-body">
-      <p><strong>Call for papers · Deadline January 31, 2027</strong></p>
-      <h3 style="margin-top: 0;">Predictive Theory and Multiscale Modeling for Advanced Nuclear Fuels</h3>
-      <p>We invite contributions to <em>Predictive Theory and Multiscale Modeling for Advanced Nuclear Fuels</em> in <em>Journal of Materials Science: Materials Theory</em>. Our PI, Karim Ahmed, is co-editing the collection with Mohammed Abdoelatef, Sudipta Biswas and Wen Jiang.</p>
-      <p>The collection welcomes theory, simulation, and data-informed approaches connecting materials mechanisms to advanced fuel performance, including oxide, metallic, ceramic, molten-salt, and TRU-bearing fuels.</p>
-      <a href="https://link.springer.com/collections/jidbjaaddc">View the collection and submission instructions →</a>
-    </div>
-  </div>
-  <div class="card mb-3">
-    <div class="card-body">
-      <p><strong>Research highlight</strong></p>
-      <h3 style="margin-top: 0;">From experiments to fast thermal-conductivity models</h3>
-      <p>We combine experimental conductivity data, mesoscale simulations and machine learning to connect microstructure with effective thermal conductivity in UO₂–BeO, UO₂–Mo and U-10Zr fuels.</p>
-      <a href="{{ '/publications/#thermal-conductivity-models' | relative_url }}">Read the publication highlight →</a>
-    </div>
-  </div>
-  <div class="card mb-3">
-    <div class="card-body">
-      <p><strong>Teaching · NUEN465</strong></p>
-      <h3 style="margin-top: 0;">Nuclear materials and computational design</h3>
-      <p>Explore the Nuclear Materials Engineering course and begin with Module 1: materials selection, reactor environments, multiscale modeling, and the evidence behind credible predictions.</p>
-      <a href="{{ '/teaching/nuen465/' | relative_url }}">Explore NUEN465 and Module 1 →</a>
-    </div>
-  </div>
+  <article class="lab-home-news-item lab-home-call">
+    <p class="lab-home-kicker"><strong>Call for papers</strong> · Deadline <time datetime="2027-01-31">January 31, 2027</time></p>
+    <h3>Predictive Theory and Multiscale Modeling for Advanced Nuclear Fuels</h3>
+    <p>Karim Ahmed is co-editing this collection in <em>Journal of Materials Science: Materials Theory</em> with Mohammed Abdoelatef, Sudipta Biswas and Wen Jiang. <a href="https://link.springer.com/collections/jidbjaaddc">Collection and submission instructions</a></p>
+  </article>
+
+  <article class="lab-home-news-item">
+    <p class="lab-home-kicker">Department news · <time datetime="2026-10-30">October 30, 2026</time></p>
+    <h3 id="hornig-tb2-msr">Texas A&amp;M team to study recycled fuel for molten salt reactors</h3>
+    <p>Lin Shao leads the $5.4 million ARPA-E HORNIG award to TEES, in partnership with Savannah River National Laboratory and Natura Resources. <a href="https://stories.tamu.edu/news/2026/10/30/texas-am-awarded-5-4-million-to-explore-turning-nuclear-waste-into-fuel/">Texas A&amp;M announcement</a> · <a href="https://arpa-e.energy.gov/sites/default/files/2026-10/HORNIG_Project_Descriptions_FINAL.pdf">ARPA-E project descriptions (PDF)</a></p>
+  </article>
+</section>
+
+<section class="lab-home-section" aria-labelledby="home-publications-heading">
+  <h2 id="home-publications-heading">Publication highlights</h2>
+  <ul class="lab-home-papers">
+    <li id="316h-bending-corrosion"><a href="{{ '/publications/#stress-corrosion-316h' | relative_url }}">How tensile stress affects corrosion in 316H stainless steel</a></li>
+    <li id="uo2-diffusion-and-creep"><a href="{{ '/publications/#uo2-defect-survival' | relative_url }}">How radiation damage affects diffusion and creep in UO₂</a> · <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Related UO₂ project</a></li>
+    <li id="fe-cr-segregation"><a href="{{ '/publications/#fe-cr-segregation' | relative_url }}">Why chromium enriches or depletes at grain boundaries</a> · <a href="{{ '/research/projects/irradiation-induced-segregation/' | relative_url }}">Related segregation project</a></li>
+    <li><a href="{{ '/publications/#uzr-processing' | relative_url }}">How processing shapes U–Zr fuel microstructure</a></li>
+    <li><a href="{{ '/publications/#thermal-conductivity-models' | relative_url }}">From experiments to fast thermal-conductivity models</a></li>
+  </ul>
+</section>
+
+<section class="lab-home-section" aria-labelledby="home-teaching-heading">
+  <h2 id="home-teaching-heading">Teaching</h2>
+  <p><a href="{{ '/teaching/nuen465/' | relative_url }}">NUEN 465: Nuclear Materials Engineering and Module 1</a></p>
 </section>
 
 <section class="lab-support" aria-labelledby="support-heading">
