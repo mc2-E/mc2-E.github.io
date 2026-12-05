@@ -50,6 +50,10 @@ html[data-theme="dark"] .lab-research { --research-accent:#efb6c0; --research-wa
         <h3><a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">High-burnup UO₂ fuel performance</a></h3>
         <p>How do irradiation defects and microstructure influence creep, fission gas release, and fracture in fuel pellets?</p>
       </li>
+      <li class="research-card" id="uo2-multiscale-fracture">
+        <h3><a href="{{ '/research/projects/#uo2-multiscale-fracture' | relative_url }}">Multiscale fracture of porous UO₂</a></h3>
+        <p>How do pores affect where cracks form and how much stress the fuel can withstand? We use atomistic simulations to inform a phase-field fracture model at the microstructure scale.</p>
+      </li>
       <li class="research-card" id="molten-salt-corrosion">
         <h3><a href="{{ '/research/projects/molten-salt-corrosion/' | relative_url }}">Molten-salt corrosion</a></h3>
         <p>How do stress, alloy transport, and salt chemistry affect corrosion in structural alloys?</p>
