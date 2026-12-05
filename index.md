@@ -73,7 +73,7 @@ html[data-theme="dark"] .lab-home-section { --home-accent:#efb6c0; --home-call:#
   <ul class="lab-home-papers">
     <li id="316h-bending-corrosion"><a href="{{ '/publications/#stress-corrosion-316h' | relative_url }}">How tensile stress affects corrosion in 316H stainless steel</a></li>
     <li id="uo2-diffusion-and-creep"><a href="{{ '/publications/#uo2-defect-survival' | relative_url }}">How radiation damage affects diffusion and creep in UO₂</a> · <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Related UO₂ project</a></li>
-    <li id="multiscale-uo2-fracture"><a href="{{ '/research/projects/#uo2-multiscale-fracture' | relative_url }}">How pores affect fracture in UO₂</a> · <a href="https://doi.org/10.1016/j.anucene.2026.112646">Merve Gencturk and Karim Ahmed’s paper</a></li>
+    <li id="multiscale-uo2-fracture"><a href="https://doi.org/10.1016/j.anucene.2026.112646">How pores affect fracture in UO₂</a> · <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Related UO₂ project</a></li>
     <li id="fe-cr-segregation"><a href="{{ '/publications/#fe-cr-segregation' | relative_url }}">Why chromium enriches or depletes at grain boundaries</a> · <a href="{{ '/research/projects/irradiation-induced-segregation/' | relative_url }}">Related segregation project</a></li>
     <li><a href="{{ '/publications/#uzr-processing' | relative_url }}">How processing shapes U–Zr fuel microstructure</a></li>
     <li><a href="{{ '/publications/#thermal-conductivity-models' | relative_url }}">From experiments to fast thermal-conductivity models</a></li>

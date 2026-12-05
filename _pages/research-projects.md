@@ -23,17 +23,11 @@ How does damage at the scale of a uranium atom affect the behavior of a fuel pel
 
 [Read the diffusion and creep publication highlight →]({{ '/publications/#uo2-defect-survival' | relative_url }})
 
+<p id="uo2-multiscale-fracture"><strong>Related publication: Multiscale fracture of porous UO₂.</strong> <a href="https://doi.org/10.1016/j.anucene.2026.112646">Merve Gencturk and Karim Ahmed</a> used molecular dynamics to inform a phase-field fracture model and study how porosity weakens UO₂ fuel. <em>Annals of Nuclear Energy</em> 239, 112646 (2026).</p>
+
 **DOE NEUP Phase II continuation.** We are extending our models for undoped fuel to study how chromium-doped UO₂ behaves at high burnup under normal operation and accident-like transients. We will combine multiscale modeling with experimental data to test predictions of creep, fission gas release, heat conduction, and cracking.
 
 [See the DOE NEUP award listing →](https://neup.inl.gov/rd/continuation/projects/) · [Read the public Phase II project abstract (PDF) →](https://neup.inl.gov/content/uploads/14/2026/04/2025-Texas-AM-PhaseII-Technical-Abstract-PIIC-25-34130.pdf)
-
-<h2 id="uo2-multiscale-fracture">Multiscale fracture of porous UO₂</h2>
-
-We study how porosity affects the strength and cracking of uranium dioxide fuel. In the published study, Merve Gencturk and Karim Ahmed used molecular dynamics to inform a mesoscale phase-field fracture model that represents local variations in stiffness. The phase-field simulations reproduced the weakening with increasing porosity seen in the atomistic simulations.
-
-**Related publications:** [Gencturk and Ahmed, “Multiscale phase-field fracture modeling of highly porous UO₂ informed by molecular dynamics,” <em>Annals of Nuclear Energy</em> 239, 112646 (2026)](https://doi.org/10.1016/j.anucene.2026.112646). At the pellet scale, [Gencturk, Faulkner, and Ahmed examined how thermal transients affect cracking patterns](https://doi.org/10.3390/ma18051162).
-
-[Related project: High-burnup UO₂ fuel performance →](#uo2-fuel-performance)
 
 <h2 id="triso-fuel-performance">TRISO fuel performance modeling</h2>
 
