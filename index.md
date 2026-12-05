@@ -60,9 +60,11 @@ html[data-theme="dark"] .lab-home-section { --home-accent:#efb6c0; --home-call:#
   </article>
 
   <article class="lab-home-news-item">
-    <p class="lab-home-kicker">Department news · <time datetime="2026-10-30">October 30, 2026</time></p>
-    <h3 id="hornig-tb2-msr">Texas A&amp;M team to study recycled fuel for molten salt reactors</h3>
-    <p>Lin Shao leads the $5.4 million ARPA-E HORNIG award to TEES, in partnership with Savannah River National Laboratory and Natura Resources. <a href="https://stories.tamu.edu/news/2026/10/30/texas-am-awarded-5-4-million-to-explore-turning-nuclear-waste-into-fuel/">Texas A&amp;M announcement</a> · <a href="https://arpa-e.energy.gov/sites/default/files/2026-10/HORNIG_Project_Descriptions_FINAL.pdf">ARPA-E project descriptions (PDF)</a></p>
+    <p class="lab-home-kicker"><strong>New funding</strong> · <time datetime="2026-10-30">October 30, 2026</time></p>
+    <h3 id="hornig-tb2-msr">MC²=E joins ARPA-E HORNIG project on molten-salt fuels</h3>
+    <p>MC²=E is collaborating with Lin Shao’s team on the Thorium-Based Transuranic Burner Molten Salt Fuel Systems (TB²-MSR) project. ARPA-E announced $5.4 million in funding to the Texas A&amp;M Engineering Experiment Station (TEES) for the project, which also includes Savannah River National Laboratory and Natura Resources.</p>
+    <p>Our lab will develop and verify CALPHAD thermodynamic models for fluoride salts and develop predictive corrosion models that account for salt chemistry, material microstructure, stress, irradiation, and interfacial electrochemistry.</p>
+    <p><a href="https://stories.tamu.edu/news/2026/10/30/texas-am-awarded-5-4-million-to-explore-turning-nuclear-waste-into-fuel/">Texas A&amp;M announcement</a> · <a href="https://arpa-e.energy.gov/sites/default/files/2026-10/HORNIG_Project_Descriptions_FINAL.pdf">ARPA-E project descriptions (PDF)</a></p>
   </article>
 </section>
 
