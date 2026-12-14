@@ -51,6 +51,7 @@ html[data-theme="dark"] .lab-home-section { --home-accent:#efb6c0; --home-call:#
       <li><a href="https://www.ans.org/meetings/wc2026/session/view-4069/">Phase-Field Modeling of Molten Salt Corrosion and Void Formation in 316 Stainless Steel</a>. <a href="{{ '/research/projects/molten-salt-corrosion/' | relative_url }}">Related corrosion research</a></li>
       <li><a href="https://www.ans.org/meetings/wc2026/session/view-4053/">Multiscale Modeling of High Burnup UO₂</a>. <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Related fuel-performance research</a></li>
     </ul>
+    <p><a href="https://www.ans.org/pubs/transactions/volume-135/">Published conference summaries in <em>ANS Transactions</em>, vol. 135</a>: molten-salt corrosion (pp. 458–461) and high-burnup UO₂ modeling (p. 465).</p>
   </article>
 
   <article class="lab-home-news-item lab-home-call">
@@ -65,6 +66,13 @@ html[data-theme="dark"] .lab-home-section { --home-accent:#efb6c0; --home-call:#
     <p>MC²=E is collaborating with Lin Shao’s team on the Thorium-Based Transuranic Burner Molten Salt Fuel Systems (TB²-MSR) project. ARPA-E announced $5.4 million in funding to the Texas A&amp;M Engineering Experiment Station (TEES) for the project, which also includes Savannah River National Laboratory and Natura Resources.</p>
     <p>Our lab will develop and verify CALPHAD thermodynamic models for fluoride salts and develop predictive corrosion models that account for salt chemistry, material microstructure, stress, irradiation, and interfacial electrochemistry.</p>
     <p><a href="https://stories.tamu.edu/news/2026/10/30/texas-am-awarded-5-4-million-to-explore-turning-nuclear-waste-into-fuel/">Texas A&amp;M announcement</a> · <a href="https://arpa-e.energy.gov/sites/default/files/2026-10/HORNIG_Project_Descriptions_FINAL.pdf">ARPA-E project descriptions (PDF)</a></p>
+  </article>
+
+  <article class="lab-home-news-item">
+    <p class="lab-home-kicker"><strong>Funding</strong> · <time datetime="2026-04-10">April 10, 2026</time></p>
+    <h3 id="neup-phase-ii">DOE NEUP Phase II: High-burnup fuel performance</h3>
+    <p>The U.S. Department of Energy awarded Texas A&amp;M University $523,793 for a Nuclear Energy University Program Phase II continuation led by Karim Ahmed. We will combine experiments and multiscale modeling to study how chromium-doped UO₂ fuel behaves at high burnup during normal operation and transients, with a focus on creep, fission gas release, heat conduction, and fracture.</p>
+    <p><a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Explore the high-burnup UO₂ project</a> · <a href="https://neup.inl.gov/rd/continuation/projects/">DOE NEUP award listing</a></p>
   </article>
 </section>
 
