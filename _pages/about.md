@@ -7,80 +7,47 @@ nav_order: 1
 ---
 
 <style>
-.lab-research { --research-accent:#500000; --research-wash:#faf6f5; --research-line:#e6d9d8; }
-html[data-theme="dark"] .lab-research { --research-accent:#efb6c0; --research-wash:#242021; --research-line:#5b4045; }
-.lab-research .research-intro { margin:0 0 .7rem; font-size:1.15rem; line-height:1.45; }
-.lab-research .research-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem 1rem; margin:0 0 1.45rem; }
-.lab-research .research-action { display:inline-block; border:1px solid var(--research-line); border-radius:.35rem; padding:.3rem .65rem; background:var(--research-wash); }
-.lab-research a { color:var(--research-accent); text-underline-offset:.16em; }
-.lab-research a:focus-visible { outline:2px solid var(--research-accent); outline-offset:.2em; }
-.lab-research .research-block { scroll-margin-top:5rem; margin:0 0 1.65rem; }
-.lab-research .research-block h2 { margin:0 0 .55rem; font-size:1.35rem; line-height:1.2; }
-.lab-research .research-grid { list-style:none; margin:0 0 .6rem; padding:0; display:grid; gap:.65rem; grid-template-columns:repeat(2,minmax(0,1fr)); }
-.lab-research .research-card { min-width:0; background:var(--research-wash); border:1px solid var(--research-line); border-top:2px solid var(--research-accent); border-radius:.45rem; padding:.65rem .8rem; }
-.lab-research .research-card h3,.lab-research .research-methods h3 { margin:0 0 .26rem; font-size:1.02rem; line-height:1.3; font-weight:700; }
-.lab-research .research-card p { margin:0; line-height:1.45; }
-.lab-research .research-all { margin:0; }
-.lab-research .research-methods { padding-top:1rem; border-top:1px solid var(--research-line); }
-.lab-research .research-triso { grid-column:1/-1; display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); gap:1rem; align-items:center; padding:.75rem .8rem; background:var(--research-wash); border:1px solid var(--research-line); border-radius:.45rem; }
-.lab-research .research-triso p { margin:0 0 .45rem; }
-.lab-research .research-triso p:last-child { margin-bottom:0; }
-.lab-research .research-triso figure { margin:0; min-width:0; }
-.lab-research .research-triso img { display:block; width:100%; max-width:15rem; height:auto; margin:0 auto; border-radius:.3rem; }
-.lab-research .research-triso figcaption { margin:.25rem 0 0; text-align:center; font-size:.76rem; }
-.lab-research .research-methods > p { margin:0 0 .8rem; }
-@media (max-width:640px) {
-  .lab-research .research-grid, .lab-research .research-triso { grid-template-columns:minmax(0,1fr); }
-  .lab-research .research-intro { font-size:1.04rem; }
-  .lab-research .research-actions { margin-bottom:1.1rem; }
-}
+.lab-research{--accent:#651b2a;--wash:#f5f0eb;--border:#d9ccc4}
+[data-theme="dark"] .lab-research{--accent:#f0a9b9;--wash:#272125;--border:#57424a}
+.lab-research .research-lede{font-size:1.1rem;max-width:46rem;margin:0 0 1.55rem}
+.lab-research h2{font-family:Georgia,serif;font-weight:500;margin:0 0 .85rem}
+.lab-research .project-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--border)}
+.lab-research .project-list li{border-bottom:1px solid var(--border);scroll-margin-top:6rem}
+.lab-research .project-link{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr) 1.3rem;align-items:center;gap:1.25rem;min-height:4.6rem;padding:.72rem .55rem;text-decoration:none;color:var(--global-text-color)}
+.lab-research .project-link:hover{background:var(--wash);text-decoration:none}
+.lab-research .project-link:hover h3{text-decoration:underline}
+.lab-research .project-link h3{color:var(--accent);font-size:1.06rem;font-weight:700;margin:0}
+.lab-research .project-link p{margin:0;font-size:.95rem;line-height:1.45}
+.lab-research .project-link span{color:var(--accent);justify-self:end}
+.lab-research .project-footer{display:flex;flex-wrap:wrap;gap:.55rem 1.4rem;margin:1rem 0 2rem}
+.lab-research a:not(.project-link){color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+.lab-research a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.lab-research .methods{padding:1.5rem;background:var(--wash);border:1px solid var(--border)}
+.lab-research .method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;margin:1rem 0}
+.lab-research .method-grid section{border-left:2px solid var(--border);padding-left:.75rem}
+.lab-research .method-grid h3{font-size:1rem;font-weight:700;margin:0 0 .27rem}
+.lab-research .method-grid p{font-size:.9rem;margin:0}
+@media(max-width:640px){.lab-research .project-link{grid-template-columns:minmax(0,1fr) 1rem;gap:.35rem .8rem}.lab-research .project-link p{grid-column:1;grid-row:2}.lab-research .project-link span{grid-column:2;grid-row:1 / span 2}.lab-research .method-grid{grid-template-columns:1fr}}
 </style>
 
 <div class="lab-research">
-  <p class="research-intro">We study how heat, stress, chemistry, and irradiation change energy materials from the microstructure to the component.</p>
-  <div class="research-actions">
-    <a class="research-action" href="#projects">Explore projects ↓</a>
-    <a href="{{ '/publications/' | relative_url }}">View publications →</a>
-  </div>
-
-  <section class="research-block" id="projects" aria-labelledby="research-projects-heading">
-    <h2 id="research-projects-heading">Research projects</h2>
-    <ul class="research-grid">
-      <li class="research-card" id="fuel-performance-of-high-burnup-uo">
-        <h3><a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">High-burnup UO₂ fuel performance</a></h3>
-        <p>How do irradiation defects and microstructure influence creep, fission gas release, and fracture in fuel pellets?</p>
-      </li>
-      <li class="research-card" id="molten-salt-corrosion">
-        <h3><a href="{{ '/research/projects/molten-salt-corrosion/' | relative_url }}">Molten-salt corrosion</a></h3>
-        <p>How do stress, alloy transport, and salt chemistry affect corrosion in structural alloys?</p>
-      </li>
-      <li class="research-card" id="irradiation-induced-segregation-in-alloys">
-        <h3><a href="{{ '/research/projects/irradiation-induced-segregation/' | relative_url }}">Irradiation-induced segregation</a></h3>
-        <p>When does irradiation enrich or deplete chromium at grain boundaries in Fe–Cr and Ni–Cr alloys?</p>
-      </li>
-      <li class="research-card" id="uzr-metallic-fuel">
-        <h3><a href="{{ '/research/projects/#uzr-processing' | relative_url }}">U–Zr metallic fuels</a></h3>
-        <p>How do casting, extrusion, and heat treatment change the phases and microstructure of U–10Zr?</p>
-      </li>
-    <li class="research-card research-triso" id="triso-fuel-performance">
-      <div>
-        <h3><a href="{{ '/research/projects/#triso-fuel-performance' | relative_url }}">TRISO fuel performance modeling</a></h3>
-        <p>How do porosity and pore shape of the carbon buffer affect the mechanical integrity of a coated fuel particle? We use MOOSE to link particle-scale thermomechanics with mesoscale phase-field fracture and estimate buffer stiffness and strength.</p>
-        <p><a href="https://doi.org/10.3390/en19010056">Read Merve Gencturk and Karim Ahmed’s paper in <em>Energies</em> →</a></p>
-      </div>
-      <figure>
-        <img src="{{ '/assets/img/triso-particle-gencturk-ahmed.jpg' | relative_url }}" loading="lazy" width="550" height="201" alt="TRISO particle cross-section showing the fuel kernel, porous carbon buffer, inner pyrolytic carbon, silicon carbide, and outer pyrolytic carbon.">
-        <figcaption>TRISO particle layers. <a href="https://doi.org/10.3390/en19010056">Gencturk and Ahmed, Fig. 1</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</figcaption>
-      </figure>
-    </li>
-    </ul>
-    <p class="research-all"><a href="{{ '/research/projects/' | relative_url }}">All project resources →</a></p>
-  </section>
-
-  <section class="research-block research-methods" id="how-we-work" aria-labelledby="research-methods-heading">
-    <h2 id="research-methods-heading">How we work</h2>
-    <p>We connect atomistic, phase-field, and finite-element models across scales. We compare model predictions with experimental evidence and develop reduced-order and machine-learning models for faster predictions, with attention to uncertainty.</p>
-    <p>We also apply these methods to fusion and battery materials.</p>
-    <p><a href="{{ '/assets/img/group_focus.jpg' | relative_url }}">View the detailed research framework →</a></p>
-  </section>
+<p class="research-lede">We study how heat, stress, chemistry, and irradiation change materials, from defects and grain boundaries to fuel pellets and structural alloys.</p>
+<section class="projects" id="projects" aria-labelledby="projects-title">
+<h2 id="projects-title">Research projects</h2><ul class="project-list"><li id="fuel-performance-of-high-burnup-uo"><a class="project-link" href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}" aria-labelledby="fuel-performance-of-high-burnup-uo-name"><h3 id="fuel-performance-of-high-burnup-uo-name">High-burnup UO₂ fuel performance</h3><p>How do irradiation defects, fission gas, and porosity affect creep, gas release, and pellet fracture?</p><span aria-hidden="true">→</span></a></li>
+<li id="triso-fuel-performance"><a class="project-link" href="{{ '/research/projects/#triso-fuel-performance' | relative_url }}" aria-labelledby="triso-fuel-performance-name"><h3 id="triso-fuel-performance-name">TRISO fuel performance</h3><p>How do pore shape and porosity in the carbon buffer affect a coated fuel particle’s mechanical integrity?</p><span aria-hidden="true">→</span></a></li>
+<li id="uzr-metallic-fuel"><a class="project-link" href="{{ '/research/projects/#uzr-processing' | relative_url }}" aria-labelledby="uzr-metallic-fuel-name"><h3 id="uzr-metallic-fuel-name">U–Zr metallic fuels</h3><p>How do processing and heat treatment change the microstructure of U–10Zr, and how does microstructure affect thermal conductivity?</p><span aria-hidden="true">→</span></a></li>
+<li id="molten-salt-corrosion"><a class="project-link" href="{{ '/research/projects/molten-salt-corrosion/' | relative_url }}" aria-labelledby="molten-salt-corrosion-name"><h3 id="molten-salt-corrosion-name">Molten-salt corrosion</h3><p>How do salt chemistry, alloy microstructure, stress, and irradiation influence selective dissolution?</p><span aria-hidden="true">→</span></a></li>
+<li id="irradiation-induced-segregation-in-alloys"><a class="project-link" href="{{ '/research/projects/irradiation-induced-segregation/' | relative_url }}" aria-labelledby="irradiation-induced-segregation-in-alloys-name"><h3 id="irradiation-induced-segregation-in-alloys-name">Irradiation-induced segregation</h3><p>When does irradiation enrich or deplete chromium at grain boundaries in Fe–Cr and Ni–Cr alloys?</p><span aria-hidden="true">→</span></a></li></ul>
+<div class="project-footer"><a href="{{ '/research/projects/' | relative_url }}">All project resources</a><a href="{{ '/publications/' | relative_url }}">View publications</a></div>
+</section>
+<section class="methods" id="how-we-work" aria-labelledby="methods-title">
+<h2 id="methods-title">How we work across scales</h2>
+<p>The methods depend on the question. Where experiments are available, we compare predictions with measurements and make clear which conditions were tested. These methods also support our work on fusion and battery materials.</p>
+<div class="method-grid">
+<section><h3>Defects and transport</h3><p>Atomistic simulations and defect kinetics reveal how irradiation affects diffusion and solute redistribution.</p></section>
+<section><h3>Microstructure and properties</h3><p>Phase-field models connect evolving grains, pores, and interfaces to properties such as strength and thermal conductivity.</p></section>
+<section><h3>Component response</h3><p>Finite-element models predict effects such as fuel deformation and cracking. Reduced-order and machine-learning models help assess more conditions at lower cost.</p></section>
+</div>
+<a class="method-link" href="{{ '/assets/img/group_focus.jpg' | relative_url }}">View the detailed research framework</a>
+</section>
 </div>

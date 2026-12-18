@@ -1,11 +1,11 @@
 ---
-layout: about
+layout: default
 title: Home
 permalink: /
 ---
 
 <style>
-.post .post-header { margin-bottom:1.15rem; }
+
 .post article .lab-home-intro { margin-bottom:.55rem; }
 .lab-home-links { display:flex; flex-wrap:wrap; gap:0 .85rem; margin:.15rem 0 .65rem; }
 .lab-home-links a { display:inline-flex; align-items:center; min-height:44px; font-weight:600; }
@@ -23,22 +23,36 @@ html[data-theme="dark"] .lab-home-section { --home-accent:#efb6c0; --home-call:#
 .lab-home-section .lab-home-papers { margin:0; padding-left:1.25em; }
 .lab-home-papers li { margin:.36rem 0; }
 .lab-home-papers li[id], .lab-home-news-item [id] { scroll-margin-top:5rem; }
+
+.lab-home-hero,.lab-home-evidence{--accent:#651b2a;--wash:#f5f0eb;--border:#d9ccc4}
+[data-theme="dark"] .lab-home-hero,[data-theme="dark"] .lab-home-evidence{--accent:#f0a9b9;--wash:#272125;--border:#57424a}
+.lab-home-hero{padding:2.6rem 0 2.15rem}
+.lab-home-hero .kicker{font-weight:700;text-transform:uppercase;letter-spacing:.105em;color:var(--accent);font-size:.78rem;margin:0 0 .7rem}
+.lab-home-hero h1{font:500 clamp(2.45rem,5.2vw,4.35rem)/1.04 Georgia,serif;letter-spacing:-.035em;max-width:52rem;margin:0 0 .9rem}
+.lab-home-hero .deck{max-width:43rem;font-size:1.08rem;margin:0 0 1.15rem}
+.lab-home-hero .actions{display:flex;align-items:center;gap:1rem 1.25rem;flex-wrap:wrap}
+.lab-home-hero a,.lab-home-evidence a{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+.lab-home-hero a.primary{background:var(--accent);color:#fff;padding:.65rem .95rem;border-radius:.35rem;font-weight:700;text-decoration:none}
+[data-theme="dark"] .lab-home-hero a.primary{color:#22171b}
+.lab-home-hero a:focus-visible,.lab-home-evidence a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.lab-home-evidence{padding:1.45rem 1.25rem;margin:0 0 1.7rem;background:var(--wash);border:1px solid var(--border)}
+.lab-home-evidence h2{font:500 1.85rem Georgia,serif;margin:0 0 .4rem}
+.lab-home-evidence .evidence-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.lab-home-evidence figure{margin:0}
+.lab-home-evidence img{display:block;width:100%;height:8.45rem;object-fit:contain;background:white;border:1px solid var(--border);border-radius:.33rem}
+.lab-home-evidence h3{font-size:1.04rem;font-weight:700;margin:.55rem 0 .2rem}
+.lab-home-evidence figcaption p{font-size:.9rem;margin:0 0 .4rem}
+.lab-home-evidence figcaption a{font-size:.8rem}
+@media(max-width:620px){.lab-home-hero{padding:1.8rem 0}.lab-home-evidence .evidence-grid{grid-template-columns:1fr;gap:1.25rem}.lab-home-evidence img{height:10.5rem}}
 </style>
 
-<p class="lab-home-intro">MC²=E is a computational materials research group led by <strong>Karim Ahmed</strong> in Texas A&amp;M’s Department of Nuclear Engineering. We connect microstructure to material performance with multiscale models, test predictions against experiments, and use machine learning and reduced-order models to make them faster.</p>
+<section class="lab-home-hero" aria-labelledby="title"><p class="kicker">Materials under Challenging Conditions for Energy</p><h1 id="title">Predicting how materials perform in extreme environments</h1><p class="deck">At Texas A&amp;M, we model how heat, stress, chemistry, and irradiation change energy materials. We connect microstructure to performance, check predictions against experiments, and use machine learning to speed up predictions.</p><div class="actions"><a class="primary" href="{{ '/about/' | relative_url }}">Explore our research <span aria-hidden="true">→</span></a><a class="secondary" href="{{ '/publications/' | relative_url }}">View publications</a></div></section>
 
-<nav class="lab-home-links" aria-label="Lab quick links">
-  <a href="{{ '/about/' | relative_url }}">Research</a>
-  <a href="{{ '/publications/' | relative_url }}">Publications</a>
-  <a href="mailto:{{ site.data.socials.email | encode_email }}">Contact</a>
-</nav>
-
-<figure class="lab-figure" style="width: 75%; margin-left: auto; margin-right: auto;">
-  <a href="{{ '/assets/img/research_workflow_2026.png' | relative_url }}" target="_blank" rel="noopener" aria-label="Open the research workflow image at full size in a new tab">
-    <img src="{{ '/assets/img/research_workflow_2026.png' | relative_url }}" alt="Three connected stages: multiscale physics, experimentally informed and validated models, and AI/ML reduced-order models. A fuel rod and turbine blade illustrate component applications; active learning feeds predictions back into models and experiments." width="1672" height="941" style="display: block; width: 100%; height: auto; border-radius: 9px;" fetchpriority="high">
-  </a>
-  <figcaption>Our research approach. <a href="{{ '/assets/img/research_workflow_2026.png' | relative_url }}" target="_blank" rel="noopener">View the full-size image (opens a new tab)</a>.</figcaption>
-</figure>
+<section class="lab-home-evidence" aria-labelledby="home-evidence-title"><h2 id="home-evidence-title">Research in practice</h2><p>Three separate studies of fracture, microstructure evolution, and heat transport.</p><div class="evidence-grid">
+<article><figure><img src="{{ '/assets/img/home-uo2-thermal-shock.jpg' | relative_url }}" alt="A cracked sintered UO₂ pellet from a thermal shock experiment beside a phase-field simulation of cracking." width="473" height="400" loading="lazy" decoding="async"><figcaption><h3>Nuclear fuel fracture</h3><p>Experiment and simulation for thermal shock in sintered UO₂.</p><a href="https://doi.org/10.1016/j.jnucmat.2022.153719">McClenny et al. · Journal of Nuclear Materials</a></figcaption></figure></article>
+<article><figure><img src="{{ '/assets/img/home-umo-phase-field.jpg' | relative_url }}" alt="Phase-field simulation showing recrystallized regions in irradiated U–Mo fuel." width="400" height="400" loading="lazy" decoding="async"><figcaption><h3>Irradiation-driven restructuring in U–Mo</h3><p>Phase-field simulation at 65% recrystallization. Experimental micrographs are available in the linked study.</p><a href="https://doi.org/10.1016/j.jnucmat.2013.01.291">Experimental reference: Kim et al. · Journal of Nuclear Materials</a></figcaption></figure></article>
+<article><figure><img src="{{ '/assets/img/home-conductivity-surrogate.jpg' | relative_url }}" alt="Parity plots comparing surrogate estimates of thermal conductivity with mesoscale simulation results." width="680" height="272" loading="lazy" decoding="async"><figcaption><h3>Thermal conductivity</h3><p>Surrogate estimates compared with mesoscale simulations.</p><a href="https://doi.org/10.3390/jne7010008">Badry et al. · Journal of Nuclear Engineering</a></figcaption></figure></article>
+</div></section>
 
 <section class="lab-home-section" aria-labelledby="updates-heading">
   <h2 id="updates-heading">Lab news</h2>
