@@ -5,7 +5,7 @@ permalink: /
 ---
 
 <style>
-.lab-home-content { box-sizing:border-box; width:100%; max-width:74rem; margin-inline:auto; padding-inline:clamp(1rem, 3vw, 2.25rem); }
+.lab-home-content { box-sizing:border-box; width:100%; max-width:74rem; margin-inline:auto;  }
 
 .post article .lab-home-intro { margin-bottom:.55rem; }
 .lab-home-links { display:flex; flex-wrap:wrap; gap:0 .85rem; margin:.15rem 0 .65rem; }
@@ -28,7 +28,9 @@ html[data-theme="dark"] .lab-home-section { --home-accent:#efb6c0; --home-call:#
 .lab-home-hero,.lab-home-evidence{--accent:#651b2a;--wash:#f5f0eb;--border:#d9ccc4}
 [data-theme="dark"] .lab-home-hero,[data-theme="dark"] .lab-home-evidence{--accent:#f0a9b9;--wash:#272125;--border:#57424a}
 .lab-home-hero{padding:2.6rem 0 2.15rem}
-.lab-home-hero .kicker{font-weight:700;text-transform:uppercase;letter-spacing:.105em;color:var(--accent);font-size:.78rem;margin:0 0 .7rem}
+.lab-home-hero .kicker{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem .7rem;font-size:clamp(.88rem, 1.5vw, 1.02rem);line-height:1.38;color:var(--global-text-color);margin:0 0 .86rem}
+.lab-home-hero .lab-home-initials{color:var(--accent);font-weight:750;font-size:1.15em;white-space:nowrap}
+.lab-home-hero .lab-home-initials::after{content:":"}
 .lab-home-hero h1{font:500 clamp(2.45rem,5.2vw,4.35rem)/1.04 Georgia,serif;letter-spacing:-.035em;max-width:52rem;margin:0 0 .9rem}
 .lab-home-hero .deck{max-width:43rem;font-size:1.08rem;margin:0 0 1.15rem}
 .lab-home-hero .actions{display:flex;align-items:center;gap:1rem 1.25rem;flex-wrap:wrap}
@@ -49,7 +51,7 @@ html[data-theme="dark"] .lab-home-section { --home-accent:#efb6c0; --home-call:#
 
 <div class="lab-home-content">
 
-<section class="lab-home-hero" aria-labelledby="title"><p class="kicker">Materials under Challenging Conditions for Energy</p><h1 id="title">Predicting how materials perform in extreme environments</h1><p class="deck">At Texas A&amp;M, we model how heat, stress, chemistry, and irradiation change energy materials. We connect microstructure to performance, check predictions against experiments, and use machine learning to speed up predictions.</p><div class="actions"><a class="primary" href="{{ '/about/' | relative_url }}">Explore our research <span aria-hidden="true">→</span></a><a class="secondary" href="{{ '/publications/' | relative_url }}">View publications</a></div></section>
+<section class="lab-home-hero" aria-labelledby="title"><p class="kicker"><strong class="lab-home-initials">MC²=E</strong><span>Materials under Challenging Conditions for Energy</span></p><h1 id="title">Predicting how materials perform in extreme environments</h1><p class="deck">At Texas A&amp;M, we model how heat, stress, chemistry, and irradiation change energy materials. We connect microstructure to performance, check predictions against experiments, and use machine learning to speed up predictions.</p><div class="actions"><a class="primary" href="{{ '/about/' | relative_url }}">Explore our research <span aria-hidden="true">→</span></a><a class="secondary" href="{{ '/publications/' | relative_url }}">View publications</a></div></section>
 
 <section class="lab-home-evidence" aria-labelledby="home-evidence-title"><h2 id="home-evidence-title">Research in practice</h2><p>Three separate studies of fracture, microstructure evolution, and heat transport.</p><div class="evidence-grid">
 <article><figure><img src="{{ '/assets/img/home-uo2-thermal-shock.jpg' | relative_url }}" alt="A cracked sintered UO₂ pellet from a thermal shock experiment beside a phase-field simulation of cracking." width="473" height="400" loading="lazy" decoding="async"><figcaption><h3>Nuclear fuel fracture</h3><p>Experiment and simulation for thermal shock in sintered UO₂.</p><a href="https://doi.org/10.1016/j.jnucmat.2022.153719">McClenny et al. · Journal of Nuclear Materials</a></figcaption></figure></article>

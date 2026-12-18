@@ -31,6 +31,11 @@ body.sticky-bottom-footer {
   max-width: $max-content-width;
 }
 
+/* Keep the reading area inset without changing the navigation or footer. */
+body > .container[role="main"] {
+  padding-inline: clamp(1.25rem, 4vw, 3.25rem);
+}
+
 // Profile
 .profile {
   img {
