@@ -5,6 +5,7 @@ permalink: /
 ---
 
 <style>
+.lab-home-content { box-sizing:border-box; width:100%; max-width:74rem; margin-inline:auto; padding-inline:clamp(1rem, 3vw, 2.25rem); }
 
 .post article .lab-home-intro { margin-bottom:.55rem; }
 .lab-home-links { display:flex; flex-wrap:wrap; gap:0 .85rem; margin:.15rem 0 .65rem; }
@@ -45,6 +46,8 @@ html[data-theme="dark"] .lab-home-section { --home-accent:#efb6c0; --home-call:#
 .lab-home-evidence figcaption a{font-size:.8rem}
 @media(max-width:620px){.lab-home-hero{padding:1.8rem 0}.lab-home-evidence .evidence-grid{grid-template-columns:1fr;gap:1.25rem}.lab-home-evidence img{height:10.5rem}}
 </style>
+
+<div class="lab-home-content">
 
 <section class="lab-home-hero" aria-labelledby="title"><p class="kicker">Materials under Challenging Conditions for Energy</p><h1 id="title">Predicting how materials perform in extreme environments</h1><p class="deck">At Texas A&amp;M, we model how heat, stress, chemistry, and irradiation change energy materials. We connect microstructure to performance, check predictions against experiments, and use machine learning to speed up predictions.</p><div class="actions"><a class="primary" href="{{ '/about/' | relative_url }}">Explore our research <span aria-hidden="true">→</span></a><a class="secondary" href="{{ '/publications/' | relative_url }}">View publications</a></div></section>
 
@@ -125,3 +128,5 @@ html[data-theme="dark"] .lab-home-section { --home-accent:#efb6c0; --home-call:#
   </a>
 </div>
 </section>
+
+</div>
