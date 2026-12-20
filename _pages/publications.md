@@ -14,6 +14,14 @@ nav_order: 2
   <p><a href="https://doi.org/10.1016/j.jnucmat.2026.157191">Read the paper (DOI 10.1016/j.jnucmat.2026.157191) →</a> · <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Fuel performance of high burnup UO₂ →</a></p>
 </section>
 
+<section aria-labelledby="uo2-pore-shape-fracture">
+  <h2 id="uo2-pore-shape-fracture">Why pore shape matters for UO₂ fracture</h2>
+  <p><strong>Merve Gencturk and Karim Ahmed</strong> · <em>Annals of Nuclear Energy</em> 239 (2026), 112646</p>
+  <p><em>Multiscale phase-field fracture modeling of highly porous UO₂ informed by molecular dynamics</em></p>
+  <p>Two samples can have the same porosity and still fracture differently. In their <em>Annals of Nuclear Energy</em> paper, Merve Gencturk and Karim Ahmed used atomistic simulations to inform a phase-field fracture model for porous UO₂. At the same porosity, elongated pores weakened the material more than round pores by concentrating stress at their tips. As the pores became more elongated, fracture strength fell faster than stiffness. The team distilled those trends into equations that fuel performance codes can use to account for pore shape.</p>
+  <p><a href="https://doi.org/10.1016/j.anucene.2026.112646">Read the paper (DOI 10.1016/j.anucene.2026.112646) →</a> · <a href="{{ '/research/projects/#uo2-fuel-performance' | relative_url }}">Fuel performance of high burnup UO₂ →</a></p>
+</section>
+
 <section aria-labelledby="fe-cr-segregation">
   <h2 id="fe-cr-segregation">Why chromium enriches or depletes at grain boundaries</h2>
   <p><strong>Russell Oplinger, Mukesh Bachhav, Karim Ahmed, and Sourabh Bhagwan Kadambi</strong> · <em>Journal of Applied Physics</em> 139(15), 155903 (2026)</p>
